@@ -1,1 +1,0 @@
-Greetings! This Wiki will serve as a repository for design patterns and other things we've figured out about Jeet over the years including what JS plugins work best with it, source code explanations, etc.
