@@ -1,5 +1,7 @@
 #### Full Width Background, Centered Content
 
+In this page you'll find a bunch of solutions to common design problems solved The Jeet Way.
+
 ```html
 <header>
     <div>
