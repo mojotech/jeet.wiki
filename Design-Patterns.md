@@ -34,3 +34,7 @@ http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-
 #### Responsive Hamburger Menu Navigation
 
 http://responsive-nav.com
+
+#### Off-Canvas
+
+http://tympanus.net/codrops/2013/08/28/transitions-for-off-canvas-navigations
