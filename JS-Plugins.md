@@ -1,4 +1,4 @@
-We've assembled a collection of modern, maintained, JS plugins that work particularly well when solving design  problems with Jeet.
+We've assembled a collection of modern, maintained, JS plugins that work particularly well when solving design  problems with Jeet. Our favorite site to browse modern plugins? http://unheap.com
 
 ---
 
