@@ -2,4 +2,5 @@ Greetings! This Wiki will serve as a repository for design patterns and other th
 
 ---
 
-[Design Patterns](https://github.com/CorySimmons/jeet/wiki/Design-Patterns)
+- [Design Patterns](https://github.com/CorySimmons/jeet/wiki/Design-Patterns)
+  - [Full Width Background, Centered Content](https://github.com/CorySimmons/jeet/wiki/Design-Patterns#full-width-background-centered-content)
