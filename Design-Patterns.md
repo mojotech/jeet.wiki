@@ -26,3 +26,7 @@ header
     > div
         center()
 ```
+
+#### Vertically Centered Header Elements
+
+http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-elements
