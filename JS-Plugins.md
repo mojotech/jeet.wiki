@@ -2,4 +2,5 @@ We've assembled a collection of modern, maintained, JS plugins that work particu
 
 ---
 
-- [placeholder.js](https://github.com/mathiasbynens/jquery-placeholder) as recommended by HTML5Please
+- [placeholder.js](https://github.com/mathiasbynens/jquery-placeholder) - recommended by HTML5Please
+- [Midway.js](http://shipp.co/midway/) - makes light work of vertically centering elements so long as their container is `position: relative` and has a set height
