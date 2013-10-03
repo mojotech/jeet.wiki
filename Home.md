@@ -44,8 +44,8 @@ Thanks for using Jeet. Be like water my friend.
 
 #### ScrollSpy
 
+- https://github.com/CorySimmons/scrollIt.js
 - https://github.com/sxalexander/jquery-scrollspy
-- https://github.com/cmpolis/scrollIt.js
 
 #### Icons
 
