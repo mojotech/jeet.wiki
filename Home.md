@@ -1,12 +1,12 @@
-From time to time we'll get off track and try to turn Jeet into this behemoth framework that does everything for you... y'know... if you do it "our way". That doesn't just sound creepy, it's controlling and really sucks.
+From time to time we'll get off track and try to turn Jeet into this behemoth framework that does everything for you... y'know... if you do it "our way". That doesn't just sound creepy, it's controlling and really sucks. Your markup becomes bloated and you don't know what's going on.
 
 In lieu of all that crap, we invite you to enjoy Jeet for what it is - an awesome grid framework with some nice little UI touches. Simple as that.
 
 We can't create better JS plugins than are already out there. I think this is where a lot of frameworks screw up. They try to do everything and lose scope.
 
-Anyway, we don't want to completely leave you hanging on some of the cooler features, so we'll use the Wiki as a reference collection of modern design patterns and JS plugins. Enjoy!
+Anyway, we don't want to completely leave you hanging on some of the cooler features, so we'll use the Wiki as a reference collection of modern design patterns and JS plugins. The more you refer to this and the better you get at implementing these solutions, the better you'll get.
 
-In this page you'll find a bunch of solutions to common design problems solved The Jeet Way.
+Be like water my friend.
 
 ---
 
