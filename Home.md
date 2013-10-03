@@ -68,6 +68,10 @@ header
         center()
 ```
 
+#### Alternative UI Kits
+
+- http://semantic-ui.com/
+
 #### Misc Patterns
 
 - http://bradfrost.github.io/this-is-responsive/patterns.html
