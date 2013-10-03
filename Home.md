@@ -31,6 +31,10 @@ Until then, up your game and be like water my friend.
 
 - https://github.com/CorySimmons/relatively-sticky
 
+#### ScrollSpy
+
+- https://github.com/cmpolis/scrollIt.js
+
 #### Full Width Background, Centered Content
 
 ```html
