@@ -14,7 +14,7 @@ Thanks for using Jeet. Be like water my friend.
 
 ---
 
-#### JS Plugin Repositories
+#### Tool Repositories
 
 - http://pineapple.io
 - http://www.unheap.com
