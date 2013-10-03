@@ -34,6 +34,10 @@ Thanks for using Jeet. Be like water my friend.
 - http://shipp.co/midway/
 - http://css-tricks.com/using-flexbox/ (IE10+)
 
+#### Parallax Scrolling
+
+- http://markdalgleish.com/projects/stellar.js/
+
 #### Fixed Navigation
 
 - https://github.com/CorySimmons/relatively-sticky
