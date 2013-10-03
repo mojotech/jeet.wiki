@@ -29,7 +29,10 @@ header
 
 #### Vertically Centered Header Elements
 
-http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-elements
+- http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-elements
+- http://blog.themeforest.net/tutorials/vertical-centering-with-css/
+- http://css-tricks.com/centering-in-the-unknown/
+- http://shipp.co/midway/
 
 #### Responsive Hamburger Menu Navigation & Off-Canvas
 
