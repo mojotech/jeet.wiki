@@ -50,6 +50,9 @@ Thanks for using Jeet. Be like water my friend.
 #### Icons
 
 - http://weloveiconfonts.com
+- http://icomoon.io/
+- https://www.iconfinder.com/
+- http://thenounproject.com/
 
 #### Full Width Background, Centered Content
 
