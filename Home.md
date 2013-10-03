@@ -8,7 +8,9 @@ Anyway, we don't want to completely leave you hanging on some of the cooler feat
 
 After using Jeet in unison with some of these well thought-out solutions for a long time, we may decide to turn some of them into mixins or even JS plugins.
 
-Until then, up your game and be like water my friend.
+And just some advice from us to you, learn Git. You will never look back and say "Man, I wasted time learning Git". You will be able to find/clone plugins quickly to test their example folders out on your own system, then delete them, etc. It's really wonderful.
+
+Thanks for using Jeet. Be like water my friend.
 
 ---
 
