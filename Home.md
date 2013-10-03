@@ -47,6 +47,10 @@ Thanks for using Jeet. Be like water my friend.
 - https://github.com/sxalexander/jquery-scrollspy
 - https://github.com/cmpolis/scrollIt.js
 
+#### Icons
+
+- http://weloveiconfonts.com
+
 #### Full Width Background, Centered Content
 
 ```html
