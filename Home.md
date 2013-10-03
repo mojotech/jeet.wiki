@@ -40,7 +40,7 @@ Thanks for using Jeet. Be like water my friend.
 
 #### Fixed Navigation
 
-- https://github.com/CorySimmons/relatively-sticky
+- https://github.com/CorySimmons/relatively-sticky (could use some [help](https://github.com/CorySimmons/relatively-sticky/issues/3))
 
 #### ScrollSpy
 
