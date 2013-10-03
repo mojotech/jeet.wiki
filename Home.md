@@ -6,7 +6,9 @@ We can't create better JS plugins than are already out there. I think this is wh
 
 Anyway, we don't want to completely leave you hanging on some of the cooler features, so we'll use the Wiki as a reference collection of modern design patterns and JS plugins. The more you refer to this and the better you get at implementing these solutions, the better you'll get.
 
-Be like water my friend.
+After using Jeet in unison with some of these well thought-out solutions for a long time, we may decide to turn some of them into mixins or even JS plugins.
+
+Until then, up your game and be like water my friend.
 
 ---
 
@@ -48,6 +50,7 @@ header
 - http://responsive-nav.com
 - http://coding.smashingmagazine.com/2013/01/15/off-canvas-navigation-for-responsive-website
 - http://tympanus.net/codrops/2013/08/28/transitions-for-off-canvas-navigations
+- http://jasonweaver.name/lab/offcanvas/
 
 #### Fixed Navigation
 
