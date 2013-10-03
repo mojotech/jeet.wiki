@@ -27,12 +27,13 @@ header
         center()
 ```
 
-#### Vertically Centered Header Elements
+#### Vertically Centering
 
 - http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-elements
 - http://blog.themeforest.net/tutorials/vertical-centering-with-css/
 - http://css-tricks.com/centering-in-the-unknown/
 - http://shipp.co/midway/
+- http://css-tricks.com/using-flexbox/ (IE10+)
 
 #### Responsive Hamburger Menu Navigation & Off-Canvas
 
