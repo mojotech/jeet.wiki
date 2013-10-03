@@ -90,3 +90,8 @@ header
 #### Misc Effects
 
 - http://h5bp.github.io/Effeckt.css/dist/
+
+#### Pastebins
+
+- http://codepen.io/
+- http://plnkr.co/
