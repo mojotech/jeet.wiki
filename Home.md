@@ -14,6 +14,11 @@ Thanks for using Jeet. Be like water my friend.
 
 ---
 
+#### JS Plugin Repositories
+
+- http://pineapple.io
+- http://www.unheap.com
+
 #### Responsive Hamburger Menu Navigation & Off-Canvas
 
 - http://responsive-nav.com
