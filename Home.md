@@ -79,13 +79,14 @@ header
         center()
 ```
 
-#### Alternative UI Kits
+#### Misc UI
 
+- http://www.cssflow.com/
 - http://semantic-ui.com/
 
 #### Misc Patterns
 
-- http://bradfrost.github.io/this-is-responsive/patterns.html
+- http://bradfrost.github.io/this-is-responsive/patterns.htm
 
 #### Misc Effects
 
