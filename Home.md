@@ -86,7 +86,7 @@ header
 
 #### Misc Patterns
 
-- http://bradfrost.github.io/this-is-responsive/patterns.htm
+- http://bradfrost.github.io/this-is-responsive/patterns.html
 
 #### Misc Effects
 
