@@ -26,6 +26,11 @@ Thanks for using Jeet. Be like water my friend.
 - http://tympanus.net/codrops/2013/08/28/transitions-for-off-canvas-navigations
 - http://jasonweaver.name/lab/offcanvas/
 
+#### Mobile First
+
+- http://designshack.net/articles/css/mobilefirst
+- *shameless plug!* http://www.amazon.com/Instant-Responsive-Design-Cory-Simmons/dp/1849699259
+
 #### Vertically Centering
 
 - http://tympanus.net/codrops/2013/07/14/justified-and-vertically-centered-header-elements
