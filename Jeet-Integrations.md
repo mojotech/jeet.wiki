@@ -3,6 +3,7 @@
 - [Manhattan](https://github.com/jmegs/Manhattan)
 
 ### Bower
+- Official: `bower install jeet`
 - [jeet-stylus](https://github.com/VinSpee/jeet-stylus)
 
 ### Compass
