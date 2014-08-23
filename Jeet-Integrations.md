@@ -1,5 +1,3 @@
-# Jeet Integrations
-
 ### Bourbon
 - [jeet-bourbon](https://github.com/dejablack/jeet-bourbon)
 - [Manhattan](https://github.com/jmegs/Manhattan)
