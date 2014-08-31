@@ -36,6 +36,7 @@
 - [scotty](https://github.com/juliancwirko/scotty)
 - [meteor-stylus-multi](https://github.com/furrio/meteor-stylus-multi/)
 - [stylus-jeet](https://github.com/davegonzalez/stylus-jeet/)
+- [meteor-s-jeet](https://github.com/juliancwirko/meteor-s-jeet)
 
 ### Mixture
 - [Jeet.gs-Mixture-Boilerplate](https://github.com/weareincred/Jeet.gs-Mixture-Boilerplate)
