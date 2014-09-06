@@ -47,6 +47,9 @@
 ### Roots
 - [jeet-roots](https://github.com/Teletraan1/jeet-roots)
 
+### Ruby on Rails
+- [jeet-rails](https://github.com/corysimmons/jeet-rails)
+
 ### Sublime Text
 - [jeet-snippets](https://github.com/markalfred/jeet-snippets)
 
