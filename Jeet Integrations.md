@@ -23,6 +23,7 @@
 - [jeet-gulp](https://github.com/muraken720/jeet-gulp)
 - [jeet-stylus-boilerplate](https://github.com/theolampert/jeet-stylus-boilerplate)
 - [ab_boilerplate](https://github.com/antoniobrandaodesign/ab_boilerplate)
+- [gulpfile-jshintrc](https://github.com/croesike/gulpfile-jshintrc)
 
 ### HTML Boilerplates
 - [jeetboy](https://github.com/telephant00/jeetboy)
