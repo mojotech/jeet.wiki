@@ -28,7 +28,6 @@
 ### HTML Boilerplates
 - [jeetboy](https://github.com/telephant00/jeetboy)
 - [Jeet-Workflow](https://github.com/bugsyAlexander/Jeet-Workflow)
-- [boilerplate](https://github.com/BenCrook/boilerplate)
 - [Front-end-Starter](https://github.com/calebdre/Front-end-Starter)
 
 ### LESS
