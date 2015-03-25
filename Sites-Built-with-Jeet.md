@@ -1,0 +1,2 @@
+- https://makeit.intel.com
+- http://mylyve.com
