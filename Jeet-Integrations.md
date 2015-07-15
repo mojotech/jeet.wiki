@@ -35,6 +35,7 @@
 - [jeet-less](https://github.com/Landerson352/jeet-less)
 
 ### Meteor
+- [meteor-kouto-swiss](https://github.com/girassolbit/meteor-kouto-swiss) (by @charlenopires)
 - [meteor-jeet](https://github.com/sbking/meteor-jeet) (by sbking)
 - [meteor-jeet](https://github.com/Meloncon/meteor-jeet) (by Meloncon)
 - [scotty](https://github.com/juliancwirko/scotty)
