@@ -22,11 +22,11 @@ Don't be surprised if you wake up tomorrow and Jeet is on version 19.1.4 or some
 
 ## Migration Strategy
 
-#### 7.0.0 removes Bower completely
+### 7.0.0 removes Bower completely
 
 Bower is old and needs to end. Just consolidate all dependencies to `package.json`. If those packages don't exist for npm, they're very easy to publish (although almost any relevant Bower pkg has an npm counterpart).
 
-#### 7.0.0 removes superfluous directories and renames `jeet.scss` and `jeet.styl` to `index.scss` and `index.styl`.
+### 7.0.0 removes superfluous directories and renames `jeet.scss` and `jeet.styl` to `index.scss` and `index.styl`.
 
 Before 7.0.0 we had a directory structure like this:
 
@@ -53,7 +53,7 @@ Other import methods:
 
 > I don't care how Sass imports libs by name. `library_name/library_name.scss` is a stupid convention Sass is forcing on people. `library_name/index` is a convention throughout the rest of the programming world. Sass admits this in an issue that's been open for years, but they haven't, and probably won't, fix this.
 
-#### `$uncycle` is completely removed and forever banished
+### `$uncycle` is completely removed and forever banished
 
 I figured out a way to remove the need for `$uncycle` using nth trickery so it has been officially removed from the API. All you have to do is go through your code and remove all mentions of it and everything should JustWork™.
 
@@ -61,7 +61,7 @@ I figured out a way to remove the need for `$uncycle` using nth trickery so it h
 
 Go through projects and rename `shift()` and `unshift()` to `move()` and `unmove()`.
 
-#### All aliasing has been removed and will remain removed
+### All aliasing has been removed and will remain removed
 
 Jeet's simple/readable API is impossible to clash with W3C Specs since the preprocessor will process these mixins _before_ they ever get to the browser.
 
@@ -102,7 +102,7 @@ col()
 
 So, if you are already using namespaces and aliases throughout a large project, preferably find+replace them with the new simple/explicit mixins. If you insist on custom namespaces/aliases, you can create them.
 
-#### SCSS uses a map for its default settings now instead of individual variables
+### SCSS uses a map for its default settings now instead of individual variables
 
 It's a bit more verbose, but this seems like the right way to approach this.
 
@@ -112,9 +112,13 @@ Refer to SCSS' API reference to see where all we're using `map`s now.
 
 Feel free to simply replace the map with individual variables like before if you're not a fan of `map-get`.
 
-#### `cf()` is now `clearfix()`
+### `cf()` is now `clearfix()`
 
 This is part of the whole alias-removal thing above. Feel free to manually re-alias it.
+
+### `$g` in size-getting functions (`column-width()`, `column-gutter()`) has been changed to the more explicit `$gutter`
+
+Anywhere you're using those functions, just ensure _if_ you are using the named argument of `$g` to upgrade it to `$gutter`.
 
 ---
 
