@@ -1,1 +1,1 @@
-Welcome to the jeet wiki!
+Welcome to the Jeet wiki! Make yourself at home!
