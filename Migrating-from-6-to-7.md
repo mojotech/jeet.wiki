@@ -116,6 +116,10 @@ Feel free to simply replace the map with individual variables like before if you
 
 This is part of the whole alias-removal thing above. Feel free to manually re-alias it.
 
+### `edit()` is now `debug()`
+
+More descriptive of what it's doing.
+
 ### `$g` in size-getting functions (`column-width()`, `column-gutter()`) has been changed to the more explicit `$gutter`
 
 Anywhere you're using those functions, just ensure _if_ you are using the named argument of `$g` to upgrade it to `$gutter`.
